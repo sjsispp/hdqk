@@ -1,8 +1,6 @@
 # HDU-KillCourse
 
-杭电抢课/选课工具，支持主修、选修、体育课程及蹲课功能。
-
-<img src="./Doc/img/香草蛋糕.jpg" width="100" height="100" alt="huohuo">
+`杭电 抢课×选课√`
 
 ## 使用
 
